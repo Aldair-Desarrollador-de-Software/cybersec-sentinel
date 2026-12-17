@@ -119,6 +119,50 @@ Misma herramienta, mismo comando (`scan-code` sobre la carpeta `examples/`), en 
 
 ---
 
+## Ejemplo real: análisis web (`scan-web`) en Windows
+
+Ejecución real en Windows 11 (CMD) del comando:
+
+```cmd
+python -m sentinel scan-web https://SITIO-AUTORIZADO -o reporte_web.html -f html
+```
+
+> El dominio analizado fue ocultado en las capturas. Usa este comando únicamente contra sitios propios o con autorización expresa.
+
+### 1) Inicio del análisis y resumen
+![scan-web en Windows - inicio y resumen](docs/img/windows-scan-web-1.png)
+
+Se lanza el comando y la herramienta muestra el banner y el resumen de hallazgos por severidad: **0 críticos, 2 altos, 2 medios, 4 bajos y 2 informativos**.
+
+### 2) Estado HTTP y certificado TLS
+![scan-web en Windows - TLS y primeros hallazgos](docs/img/windows-scan-web-2.png)
+
+- `status_code: 200`: el sitio respondió correctamente.
+- **TLS 1.3** habilitado, certificado vigente (`expired: False`) con **150 días** restantes, lo que indica una configuración de cifrado sana.
+- Primeros hallazgos de **headers de seguridad faltantes**:
+  - `[ALTO]` `Strict-Transport-Security` (HSTS): fuerza HTTPS y previene ataques de downgrade.
+  - `[ALTO]` `Content-Security-Policy`: mitiga XSS e inyección de contenido.
+  - `[MEDIO]` `X-Content-Type-Options`: evita el MIME sniffing.
+
+### 3) Más hallazgos y recomendaciones
+![scan-web en Windows - hallazgos de headers](docs/img/windows-scan-web-3.png)
+
+Cada hallazgo incluye severidad, detalle y **recomendación concreta**:
+- `[MEDIO]` `X-Frame-Options` ausente: mitiga clickjacking.
+- `[BAJO]` `Referrer-Policy`, `Permissions-Policy` y `X-XSS-Protection` ausentes.
+- `[BAJO]` header informativo `server: Apache` expuesto: conviene ocultarlo o minimizarlo para reducir el *fingerprinting*.
+
+### 4) Cierre y reporte generado
+![scan-web en Windows - reporte guardado](docs/img/windows-scan-web-4.png)
+
+- Los dos últimos hallazgos son **informativos** (versión de TLS y vigencia del certificado).
+- `errors:` aparece vacío: el análisis terminó sin fallos.
+- La herramienta confirma `[+] Reporte guardado en: ...\reporte_web.html`, un archivo HTML que se abre con doble clic en el navegador para compartir la evidencia.
+
+> El análisis es **pasivo**: solo lee la respuesta del servidor (headers, cookies y certificado). No intenta explotar vulnerabilidades.
+
+---
+
 ## Instalación por sistema operativo
 
 | Sistema | Terminal | Comando de Python | Lanzador |
