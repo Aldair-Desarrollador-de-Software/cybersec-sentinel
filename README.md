@@ -1,5 +1,14 @@
 ﻿# CyberSec Sentinel
 
+<p align="left">
+  <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows11&logoColor=white">
+  <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-22.04%2B-E95420?logo=ubuntu&logoColor=white">
+  <img alt="Kali Linux" src="https://img.shields.io/badge/Kali%20Linux-compatible-557C94?logo=kalilinux&logoColor=white">
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-12%2B-000000?logo=apple&logoColor=white">
+  <img alt="Licencia de uso ético" src="https://img.shields.io/badge/uso-%C3%A9tico%20%2F%20autorizado-critical">
+</p>
+
 **CyberSec Sentinel** es un toolkit de ciberseguridad en **Python (CLI)** diseñado como proyecto técnico/portafolio para la vacante **Ciberseguridad - Desarrollador**. Permite ejecutar evaluaciones básicas de seguridad y generar reportes de evidencia.
 
 ## ¿Qué hace este proyecto?
@@ -25,7 +34,8 @@ cybersec-sentinel/
 ├── requirements.txt             # Dependencias (PyInstaller opcional)
 ├── README.md
 ├── sentinel.bat                 # Lanzador Windows (sin instalar)
-├── docs/                        # Imágenes/diagramas del README
+├── docs/                        # Diagramas del README
+│   └── img/                     # Capturas por sistema operativo
 ├── sentinel/
 │   ├── cli.py                   # CLI principal
 │   ├── scanners/network.py      # Escaneo de puertos
@@ -92,26 +102,31 @@ Ejecutar:
 
 ---
 
-## Imágenes de compilación por sistema operativo
+## Capturas por sistema operativo
 
-A continuación se muestran ejemplos de la salida esperada al compilar/construir el proyecto en cada sistema.
+Misma herramienta, mismo comando (`scan-code` sobre la carpeta `examples/`), en la terminal nativa de cada sistema operativo.
 
-### Windows (PowerShell)
-![Compilación en Windows](docs/compile-windows.svg)
+### Windows 11 — Windows Terminal / PowerShell
+![CyberSec Sentinel en Windows 11 (PowerShell)](docs/img/windows-terminal.png)
 
-### Linux (Ubuntu / Bash)
-![Compilación en Linux](docs/compile-linux.svg)
+### Ubuntu — GNOME Terminal / Bash
+![CyberSec Sentinel en Ubuntu (GNOME Terminal)](docs/img/ubuntu-terminal.png)
 
-### macOS (Terminal / zsh)
-![Compilación en macOS](docs/compile-macos.svg)
+### macOS — Terminal / zsh
+![CyberSec Sentinel en macOS (Terminal)](docs/img/macos-terminal.png)
 
-> Nota: Las imágenes son ejemplos ilustrativos de la salida esperada de compilación/construcción en cada sistema operativo.
+> Nota: la salida mostrada es la que produce `python -m sentinel scan-code ./examples`. Las ventanas reproducen el aspecto de cada sistema (Windows 11, Ubuntu/GNOME y macOS). Si quieres reemplazarlas por capturas propias, guárdalas con los mismos nombres en `docs/img/`.
 
 ---
 
 ## Instalación por sistema operativo
 
-![Instalación por sistema operativo](docs/install-os.svg)
+| Sistema | Terminal | Comando de Python | Lanzador |
+|---|---|---|---|
+| ![Windows](https://img.shields.io/badge/-Windows-0078D4?logo=windows11&logoColor=white) | PowerShell | `python` / `py -3` | `sentinel.bat` |
+| ![Ubuntu](https://img.shields.io/badge/-Ubuntu%20%2F%20Debian-E95420?logo=ubuntu&logoColor=white) | Bash | `python3` | `python3 -m sentinel` |
+| ![Kali](https://img.shields.io/badge/-Kali%20Linux-557C94?logo=kalilinux&logoColor=white) | Bash / zsh | `python3` | `python3 -m sentinel` |
+| ![macOS](https://img.shields.io/badge/-macOS-000000?logo=apple&logoColor=white) | Terminal (zsh) | `python3` | `python3 -m sentinel` |
 
 Requisito común: **Python 3.10 o superior** (recomendado 3.11+). No necesita dependencias externas para funcionar (solo librería estándar).
 
