@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+  <defs>
+    <style>
+      .bg{fill:#0b1220} .win{fill:#111827;stroke:#334155;stroke-width:2}
+      .bar{fill:#1f2937} .title{fill:#e5e7eb;font:700 16px Segoe UI,Arial}
+      .cap{fill:#94a3b8;font:14px Segoe UI,Arial}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="640"/>
+  <text x="40" y="42" fill="#e5e7eb" font-size="28" font-weight="700" font-family="Segoe UI,Arial">Compilacion en macOS (Terminal / zsh)</text>
+  <text class="cap" x="40" y="66">Ejemplo ilustrativo de compilacion/construccion del proyecto CyberSec Sentinel</text>
+  <rect class="win" x="30" y="84" rx="10" width="1140" height="520"/>
+  <rect class="bar" x="30" y="84" rx="10" width="1140" height="38"/>
+  <rect x="30" y="110" width="1140" height="12" fill="#1f2937"/>
+  <circle cx="55" cy="103" r="7" fill="#ef4444"/>
+  <circle cx="77" cy="103" r="7" fill="#f59e0b"/>
+  <circle cx="99" cy="103" r="7" fill="#22c55e"/>
+  <text class="title" x="520.0" y="108">Terminal - compilacion</text>
+  <text x="50" y="110" fill="#d1d5db" font-size="16" font-family="Consolas, 'Courier New', monospace">aldair@MacBook-Pro cybersec-sentinel % python3 --version</text><text x="50" y="138" fill="#a7f3d0" font-size="16" font-family="Consolas, 'Courier New', monospace">Python 3.12.3</text><text x="50" y="166" fill="#d1d5db" font-size="16" font-family="Consolas, 'Courier New', monospace"></text><text x="50" y="194" fill="#d1d5db" font-size="16" font-family="Consolas, 'Courier New', monospace">aldair@MacBook-Pro cybersec-sentinel % python3 -m venv .venv &amp;&amp; source .venv/bin/activate</text><text x="50" y="222" fill="#d1d5db" font-size="16" font-family="Consolas, 'Courier New', monospace">(.venv) aldair@MacBook-Pro cybersec-sentinel % python -m pip install --upgrade pip pyinstaller</text><text x="50" y="250" fill="#a7f3d0" font-size="16" font-family="Consolas, 'Courier New', monospace">Successfully installed pyinstaller-6.6.0 pyinstaller-hooks-contrib-2024.6</text><text x="50" y="278" fill="#d1d5db" font-size="16" font-family="Consolas, 'Courier New', monospace"></text><text x="50" y="306" fill="#d1d5db" font-size="16" font-family="Consolas, 'Courier New', monospace">(.venv) aldair@MacBook-Pro cybersec-sentinel % python -m PyInstaller --onefile --name sentinel --console -m sentinel</text><text x="50" y="334" fill="#9ca3af" font-size="16" font-family="Consolas, 'Courier New', monospace">INFO: PyInstaller: 6.6.0, contrib hooks: 2024.6</text><text x="50" y="362" fill="#9ca3af" font-size="16" font-family="Consolas, 'Courier New', monospace">INFO: Analyzing hidden import 'sentinel.scanners.network'</text><text x="50" y="390" fill="#22c55e" font-size="16" font-family="Consolas, 'Courier New', monospace">INFO: Building EXE from EXE-00.toc completed successfully.</text><text x="50" y="418" fill="#d1d5db" font-size="16" font-family="Consolas, 'Courier New', monospace"></text><text x="50" y="446" fill="#d1d5db" font-size="16" font-family="Consolas, 'Courier New', monospace">(.venv) aldair@MacBook-Pro cybersec-sentinel % ./dist/sentinel --version</text><text x="50" y="474" fill="#a7f3d0" font-size="16" font-family="Consolas, 'Courier New', monospace">CyberSec Sentinel 1.0.0</text><text x="50" y="502" fill="#d1d5db" font-size="16" font-family="Consolas, 'Courier New', monospace">(.venv) aldair@MacBook-Pro cybersec-sentinel % file dist/sentinel</text><text x="50" y="530" fill="#93c5fd" font-size="16" font-family="Consolas, 'Courier New', monospace">dist/sentinel: Mach-O 64-bit executable arm64</text>
+</svg>

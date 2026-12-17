@@ -1,0 +1,20 @@
+﻿[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybersec-sentinel"
+version = "1.0.0"
+description = "Toolkit de ciberseguridad para evaluación de controles, pentesting básico y auditoría cloud"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Candidato - Grupo Salinas", email = "candidato@example.com"}]
+dependencies = []
+
+[project.scripts]
+sentinel = "sentinel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sentinel*"]

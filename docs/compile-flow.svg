@@ -1,0 +1,44 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <style>
+      .bg{fill:#0b1220} .card{fill:#121a2b;stroke:#2a3a57;stroke-width:2} .title{fill:#e5e7eb;font:700 28px Segoe UI,Arial}
+      .sub{fill:#93c5fd;font:600 18px Segoe UI,Arial} .text{fill:#cbd5e1;font:16px Consolas,monospace}
+      .muted{fill:#94a3b8;font:15px Segoe UI,Arial} .ok{fill:#22c55e;font:700 16px Segoe UI,Arial}
+      .arrow{stroke:#60a5fa;stroke-width:3;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#60a5fa"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="420"/>
+  <text class="title" x="40" y="48">CyberSec Sentinel - Como compilar / construir</text>
+  <text class="muted" x="40" y="74">Proyecto Python (CLI). 3 opciones: ejecutar directo, paquete wheel, o .exe con PyInstaller.</text>
+
+  <rect class="card" x="40" y="110" rx="12" width="320" height="250"/>
+  <text class="sub" x="70" y="145">1) Codigo fuente</text>
+  <text class="text" x="70" y="185">cybersec-sentinel/</text>
+  <text class="text" x="70" y="210">  sentinel/ (CLI)</text>
+  <text class="text" x="70" y="235">  tests/</text>
+  <text class="text" x="70" y="260">  pyproject.toml</text>
+  <text class="muted" x="70" y="300">Requiere Python 3.10+</text>
+  <text class="ok" x="70" y="330">python -m sentinel --help</text>
+
+  <rect class="card" x="440" y="110" rx="12" width="320" height="250"/>
+  <text class="sub" x="470" y="145">2) Build paquete</text>
+  <text class="text" x="470" y="185">pip install build</text>
+  <text class="text" x="470" y="210">python -m build</text>
+  <text class="muted" x="470" y="250">Salida:</text>
+  <text class="text" x="470" y="275">dist/*.whl</text>
+  <text class="text" x="470" y="300">dist/*.tar.gz</text>
+  <text class="ok" x="470" y="330">pip install dist/*.whl</text>
+
+  <rect class="card" x="840" y="110" rx="12" width="320" height="250"/>
+  <text class="sub" x="870" y="145">3) Build .exe</text>
+  <text class="text" x="870" y="185">pip install pyinstaller</text>
+  <text class="text" x="870" y="210">pyinstaller --onefile</text>
+  <text class="text" x="870" y="235">  --name sentinel</text>
+  <text class="muted" x="870" y="275">Salida:</text>
+  <text class="text" x="870" y="300">dist/sentinel.exe</text>
+  <text class="ok" x="870" y="330">./dist/sentinel.exe</text>
+
+  <path class="arrow" d="M360,235 C400,235 400,235 440,235"/>
+  <path class="arrow" d="M760,235 C800,235 800,235 840,235"/>
+</svg>

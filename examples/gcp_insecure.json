@@ -1,0 +1,19 @@
+﻿{
+  "provider": "gcp",
+  "project_id": "demo-project",
+  "storage_bucket": {
+    "uniformBucketLevelAccess": false,
+    "publicAccess": true,
+    "encryption": false
+  },
+  "gke_cluster": {
+    "enablePrivateNodes": false,
+    "logging": false
+  },
+  "compute_instance": {
+    "shieldedInstance": false
+  },
+  "iam": {
+    "permission": "*"
+  }
+}

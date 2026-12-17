@@ -1,0 +1,39 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <style>
+      .bg{fill:#0f172a}.card{fill:#121a2b;stroke:#334155;stroke-width:2}
+      .h{fill:#e5e7eb;font:700 26px Segoe UI,Arial}.t{fill:#93c5fd;font:700 18px Segoe UI,Arial}
+      .c{fill:#d1d5db;font:14px Consolas,monospace}.m{fill:#94a3b8;font:14px Segoe UI,Arial}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="360"/>
+  <text class="h" x="40" y="44">Instalacion por sistema operativo</text>
+  <text class="m" x="40" y="70">Mismo proyecto, comandos segun cada SO. Requisito comun: Python 3.10+.</text>
+
+  <rect class="card" x="40" y="95" rx="12" width="350" height="230"/>
+  <text class="t" x="65" y="130">Windows (PowerShell)</text>
+  <text class="c" x="65" y="165">py -3 --version</text>
+  <text class="c" x="65" y="190">py -3 -m venv .venv</text>
+  <text class="c" x="65" y="215">.\.venv\Scripts\Activate.ps1</text>
+  <text class="c" x="65" y="240">pip install -e .</text>
+  <text class="c" x="65" y="265">sentinel --help</text>
+  <text class="m" x="65" y="300">EXE: PyInstaller genera sentinel.exe</text>
+
+  <rect class="card" x="425" y="95" rx="12" width="350" height="230"/>
+  <text class="t" x="450" y="130">Linux (Ubuntu/Debian)</text>
+  <text class="c" x="450" y="165">python3 --version</text>
+  <text class="c" x="450" y="190">python3 -m venv .venv</text>
+  <text class="c" x="450" y="215">source .venv/bin/activate</text>
+  <text class="c" x="450" y="240">pip install -e .</text>
+  <text class="c" x="450" y="265">sentinel --help</text>
+  <text class="m" x="450" y="300">Binario: PyInstaller genera "sentinel"</text>
+
+  <rect class="card" x="810" y="95" rx="12" width="350" height="230"/>
+  <text class="t" x="835" y="130">macOS (Terminal/zsh)</text>
+  <text class="c" x="835" y="165">python3 --version</text>
+  <text class="c" x="835" y="190">python3 -m venv .venv</text>
+  <text class="c" x="835" y="215">source .venv/bin/activate</text>
+  <text class="c" x="835" y="240">pip install -e .</text>
+  <text class="c" x="835" y="265">sentinel --help</text>
+  <text class="m" x="835" y="300">Binario: PyInstaller genera "sentinel"</text>
+</svg>

@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs><style>
+    .bg{fill:#0b1220}.card{fill:#121a2b;stroke:#2a3a57;stroke-width:2}
+    .h{fill:#e5e7eb;font:700 26px Segoe UI,Arial}.t{fill:#93c5fd;font:700 16px Segoe UI,Arial}
+    .c{fill:#d1d5db;font:14px Consolas,monospace}.m{fill:#94a3b8;font:14px Segoe UI,Arial}
+    .ok{fill:#22c55e;font:700 14px Segoe UI,Arial}
+  </style></defs>
+  <rect class="bg" width="1200" height="300"/>
+  <text class="h" x="40" y="44">Arquitectura del proyecto</text>
+  <rect class="card" x="40" y="80" rx="10" width="260" height="170"/>
+  <text class="t" x="60" y="110">CLI</text>
+  <text class="c" x="60" y="140">sentinel/cli.py</text>
+  <text class="c" x="60" y="165">scan-ports</text>
+  <text class="c" x="60" y="185">scan-web / scan-code</text>
+  <text class="c" x="60" y="205">audit-cloud / full-scan</text>
+  <rect class="card" x="330" y="80" rx="10" width="260" height="170"/>
+  <text class="t" x="350" y="110">Scanners</text>
+  <text class="c" x="350" y="140">network.py (puertos)</text>
+  <text class="c" x="350" y="165">websec.py (headers/TLS)</text>
+  <text class="c" x="350" y="190">sast.py (codigo seguro)</text>
+  <rect class="card" x="620" y="80" rx="10" width="260" height="170"/>
+  <text class="t" x="640" y="110">Cloud + Crypto</text>
+  <text class="c" x="640" y="140">cloud/auditor.py</text>
+  <text class="c" x="640" y="165">AWS / Azure / GCP</text>
+  <text class="c" x="640" y="190">crypto/utils.py</text>
+  <rect class="card" x="910" y="80" rx="10" width="250" height="170"/>
+  <text class="t" x="930" y="110">Reportes</text>
+  <text class="c" x="930" y="140">reporting/report.py</text>
+  <text class="c" x="930" y="165">HTML / JSON / TXT</text>
+  <text class="ok" x="930" y="205">Evidencia para auditoria</text>
+</svg>

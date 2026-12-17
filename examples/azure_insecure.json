@@ -1,0 +1,19 @@
+﻿{
+  "Provider": "Azure",
+  "StorageAccount": {
+    "Name": "demostorage",
+    "SecureTransferRequired": false,
+    "PublicAccess": true,
+    "Encryption": false
+  },
+  "WebApp": {
+    "HttpsOnly": false,
+    "MinTlsVersion": "1.0"
+  },
+  "MFA": {
+    "Enabled": false
+  },
+  "Logging": {
+    "Enabled": false
+  }
+}

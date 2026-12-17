@@ -1,0 +1,28 @@
+﻿{
+  "Provider": "AWS",
+  "S3Bucket": {
+    "Name": "demo-public-bucket",
+    "ACL": "public-read",
+    "Versioning": "Disabled",
+    "Encryption": false,
+    "Logging": false
+  },
+  "SecurityGroup": {
+    "Ingress": [
+      {"Port": 22, "Source": "0.0.0.0/0"},
+      {"Port": 3389, "Source": "0.0.0.0/0"}
+    ]
+  },
+  "IAMPolicy": {
+    "Action": "*",
+    "Resource": "*"
+  },
+  "RDS": {
+    "PubliclyAccessible": true,
+    "StorageEncrypted": false
+  },
+  "CloudTrail": {
+    "Enabled": false,
+    "MultiRegion": false
+  }
+}
